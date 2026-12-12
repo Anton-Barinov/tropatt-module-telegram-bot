@@ -1,6 +1,6 @@
 {
     "name": "crm.telegram-bot",
-    "version": "1.0.19",
+    "version": "1.0.23",
     "vendor": "crm",
     "author": "Anton Barinov",
     "author_url": "https://github.com/Anton-Barinov",
@@ -63,10 +63,9 @@
             "workspace_required": true,
             "input_schema": {
                 "type": "object",
-                "properties": [],
+                "properties": {},
                 "additionalProperties": false
             }
         }
-    ],
-    "signature": "366b709310c7a28141fb636644eb5e6684f6b6143f9560e90157aed5bbfa69a1"
+    ]
 }
